@@ -8,164 +8,164 @@
   "entry": "09:50",
   "close": "16:00",
   "sessions": 132,
-  "days": 44,
-  "from": "2026-09-21",
+  "days": 40,
+  "from": "2026-09-25",
   "to": "2026-11-19",
-  "scored_at": "2026-11-28",
+  "scored_at": "2026-12-05",
   "symbols": {
     "ES": {
       "call": {
-        "sessions": 44,
-        "n_levels": 73,
+        "sessions": 40,
+        "n_levels": 67,
         "fade": {
-          "n": 17,
+          "n": 14,
           "stop_pct": 0.174,
           "exp": {
-            "1": -0.412,
-            "1.5": -0.348,
-            "2": -0.23
+            "1": -0.429,
+            "1.5": -0.387,
+            "2": -0.279
           },
           "win": {
-            "1": 0.294,
-            "1.5": 0.235,
-            "2": 0.235
+            "1": 0.286,
+            "1.5": 0.214,
+            "2": 0.214
           },
           "by_era": {
             "single": {
-              "n": 5,
-              "exp_plan": -0.282
+              "n": 2,
+              "exp_plan": -0.456
             },
             "multi": {
               "n": 12,
               "exp_plan": -0.375
             }
           },
-          "exp_plan": -0.348,
-          "win_plan": 0.235,
+          "exp_plan": -0.387,
+          "win_plan": 0.214,
           "wall": {
-            "n": 17,
-            "exp": 0.105,
-            "win": 0.235,
-            "avg_target_r": 2.72
+            "n": 14,
+            "exp": -0.047,
+            "win": 0.214,
+            "avg_target_r": 2.46
           },
           "by_open": {
-            "out": {
-              "n": 7,
-              "exp_plan": -0.643
-            },
             "in": {
-              "n": 9,
-              "exp_plan": -0.324
+              "n": 8,
+              "exp_plan": -0.375
+            },
+            "out": {
+              "n": 5,
+              "exp_plan": -0.5
             }
           },
-          "rate": 0.233
+          "rate": 0.209
         },
         "breakout": {
-          "n": 15,
-          "stop_pct": 0.1,
+          "n": 12,
+          "stop_pct": 0.187,
           "exp": {
-            "1": 0.333,
-            "1.5": 0.333,
-            "2": 0.4
+            "1": 0.043,
+            "1.5": 0.146,
+            "2": 0.062
           },
           "win": {
-            "1": 0.667,
-            "1.5": 0.533,
-            "2": 0.467
+            "1": 0.5,
+            "1.5": 0.333,
+            "2": 0.25
           },
           "by_era": {
             "single": {
-              "n": 5,
-              "exp_plan": 0.5
+              "n": 2,
+              "exp_plan": 0.25
             },
             "multi": {
               "n": 10,
-              "exp_plan": 0.25
+              "exp_plan": 0.125
             }
           },
-          "exp_plan": 0.333,
-          "win_plan": 0.533,
+          "exp_plan": 0.146,
+          "win_plan": 0.333,
           "wall": {
-            "n": 15,
-            "exp": 0.302,
-            "win": 0.4,
-            "avg_target_r": 4.57
+            "n": 12,
+            "exp": 0.129,
+            "win": 0.333,
+            "avg_target_r": 3.15
           },
           "by_open": {
-            "out": {
-              "n": 7,
-              "exp_plan": 0.429
-            },
             "in": {
-              "n": 8,
-              "exp_plan": 0.25
+              "n": 6,
+              "exp_plan": 0.458
+            },
+            "out": {
+              "n": 5,
+              "exp_plan": 0.0
             }
           },
-          "rate": 0.205
+          "rate": 0.179
         }
       },
       "put": {
-        "sessions": 44,
-        "n_levels": 66,
+        "sessions": 40,
+        "n_levels": 58,
         "fade": {
-          "n": 31,
-          "stop_pct": 0.275,
+          "n": 29,
+          "stop_pct": 0.286,
           "exp": {
-            "1": -0.152,
-            "1.5": -0.081,
-            "2": -0.214
+            "1": -0.093,
+            "1.5": -0.044,
+            "2": -0.114
           },
           "win": {
-            "1": 0.387,
-            "1.5": 0.29,
-            "2": 0.129
-          },
-          "by_era": {
-            "single": {
-              "n": 8,
-              "exp_plan": -0.209
-            },
-            "multi": {
-              "n": 23,
-              "exp_plan": -0.037
-            }
-          },
-          "exp_plan": -0.081,
-          "win_plan": 0.29,
-          "wall": {
-            "n": 31,
-            "exp": -0.004,
-            "win": 0.258,
-            "avg_target_r": 1.74
-          },
-          "by_open": {
-            "in": {
-              "n": 21,
-              "exp_plan": -0.104
-            },
-            "out": {
-              "n": 10,
-              "exp_plan": -0.035
-            }
-          },
-          "rate": 0.47
-        },
-        "breakout": {
-          "n": 27,
-          "stop_pct": 0.171,
-          "exp": {
-            "1": 0.111,
-            "1.5": 0.111,
-            "2": 0.333
-          },
-          "win": {
-            "1": 0.556,
-            "1.5": 0.444,
-            "2": 0.444
+            "1": 0.414,
+            "1.5": 0.31,
+            "2": 0.172
           },
           "by_era": {
             "single": {
               "n": 6,
+              "exp_plan": -0.202
+            },
+            "multi": {
+              "n": 23,
+              "exp_plan": -0.002
+            }
+          },
+          "exp_plan": -0.044,
+          "win_plan": 0.31,
+          "wall": {
+            "n": 29,
+            "exp": 0.138,
+            "win": 0.345,
+            "avg_target_r": 1.63
+          },
+          "by_open": {
+            "in": {
+              "n": 18,
+              "exp_plan": -0.178
+            },
+            "out": {
+              "n": 10,
+              "exp_plan": 0.044
+            }
+          },
+          "rate": 0.5
+        },
+        "breakout": {
+          "n": 25,
+          "stop_pct": 0.171,
+          "exp": {
+            "1": 0.12,
+            "1.5": 0.1,
+            "2": 0.32
+          },
+          "win": {
+            "1": 0.56,
+            "1.5": 0.44,
+            "2": 0.44
+          },
+          "by_era": {
+            "single": {
+              "n": 4,
               "exp_plan": 0.25
             },
             "multi": {
@@ -173,288 +173,288 @@
               "exp_plan": 0.071
             }
           },
-          "exp_plan": 0.111,
-          "win_plan": 0.444,
+          "exp_plan": 0.1,
+          "win_plan": 0.44,
           "wall": {
-            "n": 27,
-            "exp": 0.226,
-            "win": 0.407,
-            "avg_target_r": 1.92
+            "n": 25,
+            "exp": 0.152,
+            "win": 0.4,
+            "avg_target_r": 1.79
           },
           "by_open": {
             "in": {
-              "n": 18,
-              "exp_plan": 0.111
+              "n": 16,
+              "exp_plan": 0.094
             },
             "out": {
               "n": 9,
               "exp_plan": 0.111
             }
           },
-          "rate": 0.409
+          "rate": 0.431
         }
       }
     },
     "GC": {
       "call": {
-        "sessions": 44,
-        "n_levels": 77,
+        "sessions": 40,
+        "n_levels": 70,
         "fade": {
-          "n": 14,
-          "stop_pct": 0.172,
+          "n": 13,
+          "stop_pct": 0.147,
           "exp": {
-            "1": 0.619,
-            "1.5": 0.716,
-            "2": 0.359
+            "1": 0.431,
+            "1.5": 0.585,
+            "2": 0.533
           },
           "win": {
-            "1": 0.786,
-            "1.5": 0.571,
-            "2": 0.357
+            "1": 0.692,
+            "1.5": 0.615,
+            "2": 0.462
           },
           "by_era": {
             "single": {
-              "n": 14,
-              "exp_plan": 0.716
+              "n": 13,
+              "exp_plan": 0.585
             }
           },
-          "exp_plan": 0.716,
-          "win_plan": 0.571,
+          "exp_plan": 0.585,
+          "win_plan": 0.615,
           "wall": {
-            "n": 14,
-            "exp": 0.328,
-            "win": 0.357,
-            "avg_target_r": 3.31
+            "n": 13,
+            "exp": 0.38,
+            "win": 0.385,
+            "avg_target_r": 3.77
           },
           "by_open": {
             "in": {
-              "n": 4,
-              "exp_plan": -0.057
+              "n": 3,
+              "exp_plan": 0.667
             },
             "out": {
               "n": 10,
-              "exp_plan": 1.025
+              "exp_plan": 0.561
             }
           },
-          "rate": 0.182
+          "rate": 0.186
         },
         "breakout": {
-          "n": 12,
-          "stop_pct": 0.346,
+          "n": 11,
+          "stop_pct": 0.629,
           "exp": {
-            "1": -0.307,
-            "1.5": -0.342,
-            "2": -0.3
+            "1": -0.154,
+            "1.5": -0.156,
+            "2": -0.156
           },
           "win": {
-            "1": 0.167,
-            "1.5": 0.083,
-            "2": 0.083
+            "1": 0.091,
+            "1.5": 0.0,
+            "2": 0.0
           },
           "by_era": {
             "single": {
-              "n": 12,
-              "exp_plan": -0.342
+              "n": 11,
+              "exp_plan": -0.156
             }
           },
-          "exp_plan": -0.342,
-          "win_plan": 0.083,
+          "exp_plan": -0.156,
+          "win_plan": 0.0,
           "wall": {
-            "n": 12,
-            "exp": -0.318,
+            "n": 11,
+            "exp": -0.156,
             "win": 0.0,
-            "avg_target_r": 2.0
+            "avg_target_r": 1.71
           },
           "by_open": {
             "in": {
-              "n": 4,
-              "exp_plan": -0.656
+              "n": 3,
+              "exp_plan": -0.437
             },
             "out": {
               "n": 8,
-              "exp_plan": -0.185
+              "exp_plan": -0.05
             }
           },
-          "rate": 0.156
+          "rate": 0.157
         }
       },
       "put": {
-        "sessions": 44,
-        "n_levels": 62,
+        "sessions": 40,
+        "n_levels": 57,
         "fade": {
-          "n": 23,
+          "n": 22,
           "stop_pct": 0.192,
           "exp": {
-            "1": 0.092,
-            "1.5": 0.205,
-            "2": 0.239
+            "1": 0.142,
+            "1.5": 0.26,
+            "2": 0.296
           },
           "win": {
-            "1": 0.522,
-            "1.5": 0.435,
-            "2": 0.348
+            "1": 0.545,
+            "1.5": 0.455,
+            "2": 0.364
           },
           "by_era": {
             "single": {
-              "n": 23,
-              "exp_plan": 0.205
+              "n": 22,
+              "exp_plan": 0.26
             }
           },
-          "exp_plan": 0.205,
-          "win_plan": 0.435,
+          "exp_plan": 0.26,
+          "win_plan": 0.455,
           "wall": {
-            "n": 23,
-            "exp": 0.08,
-            "win": 0.217,
-            "avg_target_r": 4.45
+            "n": 22,
+            "exp": 0.129,
+            "win": 0.227,
+            "avg_target_r": 4.09
           },
           "by_open": {
-            "in": {
-              "n": 10,
-              "exp_plan": 0.363
-            },
             "out": {
               "n": 13,
               "exp_plan": 0.084
+            },
+            "in": {
+              "n": 7,
+              "exp_plan": 0.59
             }
           },
-          "rate": 0.371
+          "rate": 0.386
         },
         "breakout": {
-          "n": 20,
-          "stop_pct": 0.165,
+          "n": 19,
+          "stop_pct": 0.19,
           "exp": {
-            "1": 0.153,
-            "1.5": 0.178,
-            "2": 0.403
+            "1": 0.115,
+            "1.5": 0.247,
+            "2": 0.413
           },
           "win": {
-            "1": 0.55,
-            "1.5": 0.45,
-            "2": 0.45
+            "1": 0.526,
+            "1.5": 0.474,
+            "2": 0.421
           },
           "by_era": {
             "single": {
-              "n": 20,
-              "exp_plan": 0.178
+              "n": 19,
+              "exp_plan": 0.247
             }
           },
-          "exp_plan": 0.178,
-          "win_plan": 0.45,
+          "exp_plan": 0.247,
+          "win_plan": 0.474,
           "wall": {
-            "n": 20,
-            "exp": 0.313,
-            "win": 0.2,
-            "avg_target_r": 5.42
+            "n": 19,
+            "exp": 0.27,
+            "win": 0.211,
+            "avg_target_r": 4.76
           },
           "by_open": {
-            "in": {
-              "n": 7,
-              "exp_plan": -0.524
-            },
             "out": {
               "n": 13,
-              "exp_plan": 0.556
+              "exp_plan": 0.564
+            },
+            "in": {
+              "n": 5,
+              "exp_plan": -0.829
             }
           },
-          "rate": 0.323
+          "rate": 0.333
         }
       }
     },
     "NQ": {
       "call": {
-        "sessions": 44,
-        "n_levels": 75,
+        "sessions": 40,
+        "n_levels": 69,
         "fade": {
-          "n": 25,
-          "stop_pct": 0.331,
+          "n": 21,
+          "stop_pct": 0.332,
           "exp": {
-            "1": -0.091,
-            "1.5": -0.011,
-            "2": -0.011
+            "1": -0.013,
+            "1.5": 0.059,
+            "2": 0.033
           },
           "win": {
-            "1": 0.36,
-            "1.5": 0.32,
-            "2": 0.16
+            "1": 0.381,
+            "1.5": 0.333,
+            "2": 0.143
           },
           "by_era": {
             "single": {
-              "n": 8,
-              "exp_plan": 0.25
+              "n": 4,
+              "exp_plan": 0.875
             },
             "multi": {
               "n": 17,
-              "exp_plan": -0.133
+              "exp_plan": -0.134
             }
           },
-          "exp_plan": -0.011,
-          "win_plan": 0.32,
+          "exp_plan": 0.059,
+          "win_plan": 0.333,
           "wall": {
-            "n": 25,
-            "exp": 0.114,
-            "win": 0.24,
-            "avg_target_r": 2.01
+            "n": 21,
+            "exp": 0.167,
+            "win": 0.238,
+            "avg_target_r": 1.89
           },
           "by_open": {
-            "out": {
-              "n": 10,
-              "exp_plan": -0.284
-            },
             "in": {
-              "n": 14,
-              "exp_plan": 0.077
+              "n": 12,
+              "exp_plan": 0.047
+            },
+            "out": {
+              "n": 8,
+              "exp_plan": -0.105
             }
           },
-          "rate": 0.333
+          "rate": 0.304
         },
         "breakout": {
-          "n": 21,
-          "stop_pct": 0.174,
+          "n": 17,
+          "stop_pct": 0.131,
           "exp": {
-            "1": 0.339,
-            "1.5": 0.53,
-            "2": 0.244
+            "1": 0.335,
+            "1.5": 0.598,
+            "2": 0.892
           },
           "win": {
-            "1": 0.619,
-            "1.5": 0.571,
-            "2": 0.381
+            "1": 0.647,
+            "1.5": 0.588,
+            "2": 0.588
           },
           "by_era": {
             "single": {
-              "n": 7,
-              "exp_plan": 0.429
+              "n": 3,
+              "exp_plan": 0.667
             },
             "multi": {
               "n": 14,
-              "exp_plan": 0.58
+              "exp_plan": 0.583
             }
           },
-          "exp_plan": 0.53,
-          "win_plan": 0.571,
+          "exp_plan": 0.598,
+          "win_plan": 0.588,
           "wall": {
-            "n": 20,
-            "exp": 0.305,
-            "win": 0.5,
-            "avg_target_r": 1.93
+            "n": 17,
+            "exp": 0.689,
+            "win": 0.588,
+            "avg_target_r": 2.19
           },
           "by_open": {
             "out": {
-              "n": 9,
-              "exp_plan": 0.816
+              "n": 7,
+              "exp_plan": 0.637
             },
             "in": {
-              "n": 12,
-              "exp_plan": 0.314
+              "n": 9,
+              "exp_plan": 0.744
             }
           },
-          "rate": 0.28
+          "rate": 0.246
         }
       },
       "put": {
-        "sessions": 44,
-        "n_levels": 63,
+        "sessions": 40,
+        "n_levels": 55,
         "fade": {
           "n": 30,
           "stop_pct": 0.31,
@@ -488,15 +488,15 @@
           },
           "by_open": {
             "in": {
-              "n": 20,
-              "exp_plan": 0.449
+              "n": 19,
+              "exp_plan": 0.393
             },
             "out": {
               "n": 10,
               "exp_plan": 0.185
             }
           },
-          "rate": 0.476
+          "rate": 0.545
         },
         "breakout": {
           "n": 25,
@@ -539,7 +539,7 @@
               "exp_plan": -0.299
             }
           },
-          "rate": 0.397
+          "rate": 0.455
         }
       }
     }
@@ -549,24 +549,24 @@
       "range": {
         "all": {
           "all": {
-            "n": 44,
-            "exp_plan": 0.139
+            "n": 40,
+            "exp_plan": 0.095
           }
         },
         "open_vs_flip": {
           "above": {
-            "n": 19,
-            "exp_plan": 0.379
+            "n": 16,
+            "exp_plan": 0.244
           },
           "below": {
-            "n": 25,
-            "exp_plan": -0.044
+            "n": 24,
+            "exp_plan": -0.004
           }
         },
         "regime": {
           "positive": {
-            "n": 21,
-            "exp_plan": 0.193
+            "n": 17,
+            "exp_plan": 0.103
           },
           "negative": {
             "n": 23,
@@ -574,37 +574,37 @@
           }
         },
         "wall_in_path": {
-          "clear": {
-            "n": 18,
-            "exp_plan": 0.59
-          },
           "blocked": {
-            "n": 26,
-            "exp_plan": -0.173
+            "n": 24,
+            "exp_plan": -0.158
+          },
+          "clear": {
+            "n": 16,
+            "exp_plan": 0.476
           }
         }
       },
       "mid": {
         "all": {
           "all": {
-            "n": 44,
+            "n": 40,
             "exp_plan": 0.25
           }
         },
         "open_vs_flip": {
           "above": {
-            "n": 19,
-            "exp_plan": 0.184
+            "n": 16,
+            "exp_plan": 0.094
           },
           "below": {
-            "n": 25,
-            "exp_plan": 0.3
+            "n": 24,
+            "exp_plan": 0.354
           }
         },
         "regime": {
           "positive": {
-            "n": 21,
-            "exp_plan": 0.071
+            "n": 17,
+            "exp_plan": 0.029
           },
           "negative": {
             "n": 23,
@@ -612,13 +612,13 @@
           }
         },
         "wall_in_path": {
-          "clear": {
-            "n": 18,
-            "exp_plan": 0.806
-          },
           "blocked": {
-            "n": 26,
-            "exp_plan": -0.135
+            "n": 24,
+            "exp_plan": -0.062
+          },
+          "clear": {
+            "n": 16,
+            "exp_plan": 0.719
           }
         }
       }
@@ -627,76 +627,76 @@
       "range": {
         "all": {
           "all": {
-            "n": 44,
-            "exp_plan": 0.186
+            "n": 40,
+            "exp_plan": 0.154
           }
         },
         "open_vs_flip": {
-          "above": {
-            "n": 12,
-            "exp_plan": -0.09
-          },
           "below": {
-            "n": 32,
-            "exp_plan": 0.289
+            "n": 30,
+            "exp_plan": 0.258
+          },
+          "above": {
+            "n": 10,
+            "exp_plan": -0.158
           }
         },
         "regime": {
-          "positive": {
-            "n": 16,
-            "exp_plan": 0.081
-          },
           "negative": {
             "n": 28,
             "exp_plan": 0.246
+          },
+          "positive": {
+            "n": 12,
+            "exp_plan": -0.061
           }
         },
         "wall_in_path": {
-          "clear": {
-            "n": 22,
-            "exp_plan": 0.086
-          },
           "blocked": {
-            "n": 22,
-            "exp_plan": 0.285
+            "n": 19,
+            "exp_plan": 0.303
+          },
+          "clear": {
+            "n": 21,
+            "exp_plan": 0.019
           }
         }
       },
       "mid": {
         "all": {
           "all": {
-            "n": 44,
-            "exp_plan": 0.159
+            "n": 40,
+            "exp_plan": 0.186
           }
         },
         "open_vs_flip": {
-          "above": {
-            "n": 12,
-            "exp_plan": -0.171
-          },
           "below": {
-            "n": 32,
-            "exp_plan": 0.282
+            "n": 30,
+            "exp_plan": 0.333
+          },
+          "above": {
+            "n": 10,
+            "exp_plan": -0.255
           }
         },
         "regime": {
-          "positive": {
-            "n": 16,
-            "exp_plan": -0.157
-          },
           "negative": {
             "n": 28,
             "exp_plan": 0.339
+          },
+          "positive": {
+            "n": 12,
+            "exp_plan": -0.171
           }
         },
         "wall_in_path": {
-          "clear": {
-            "n": 22,
-            "exp_plan": 0.361
-          },
           "blocked": {
-            "n": 22,
-            "exp_plan": -0.044
+            "n": 19,
+            "exp_plan": 0.053
+          },
+          "clear": {
+            "n": 21,
+            "exp_plan": 0.307
           }
         }
       }
@@ -705,24 +705,24 @@
       "range": {
         "all": {
           "all": {
-            "n": 44,
-            "exp_plan": -0.043
+            "n": 40,
+            "exp_plan": -0.172
           }
         },
         "open_vs_flip": {
-          "above": {
-            "n": 8,
-            "exp_plan": 0.148
-          },
           "below": {
-            "n": 36,
-            "exp_plan": -0.085
+            "n": 35,
+            "exp_plan": -0.13
+          },
+          "above": {
+            "n": 5,
+            "exp_plan": -0.464
           }
         },
         "regime": {
           "positive": {
-            "n": 12,
-            "exp_plan": 0.222
+            "n": 8,
+            "exp_plan": -0.293
           },
           "negative": {
             "n": 32,
@@ -731,36 +731,36 @@
         },
         "wall_in_path": {
           "blocked": {
-            "n": 32,
-            "exp_plan": -0.127
+            "n": 30,
+            "exp_plan": -0.235
           },
           "clear": {
-            "n": 12,
-            "exp_plan": 0.182
+            "n": 10,
+            "exp_plan": 0.018
           }
         }
       },
       "mid": {
         "all": {
           "all": {
-            "n": 44,
-            "exp_plan": 0.093
+            "n": 40,
+            "exp_plan": 0.029
           }
         },
         "open_vs_flip": {
-          "above": {
-            "n": 8,
-            "exp_plan": 0.23
-          },
           "below": {
-            "n": 36,
-            "exp_plan": 0.062
+            "n": 35,
+            "exp_plan": 0.093
+          },
+          "above": {
+            "n": 5,
+            "exp_plan": -0.418
           }
         },
         "regime": {
           "positive": {
-            "n": 12,
-            "exp_plan": 0.237
+            "n": 8,
+            "exp_plan": -0.011
           },
           "negative": {
             "n": 32,
@@ -769,12 +769,12 @@
         },
         "wall_in_path": {
           "blocked": {
-            "n": 32,
-            "exp_plan": 0.052
+            "n": 30,
+            "exp_plan": 0.038
           },
           "clear": {
-            "n": 12,
-            "exp_plan": 0.203
+            "n": 10,
+            "exp_plan": 0.0
           }
         }
       }
@@ -783,24 +783,24 @@
       "range": {
         "all": {
           "all": {
-            "n": 132,
-            "exp_plan": 0.094
+            "n": 120,
+            "exp_plan": 0.026
           }
         },
         "open_vs_flip": {
           "above": {
-            "n": 39,
-            "exp_plan": 0.187
+            "n": 31,
+            "exp_plan": 0.0
           },
           "below": {
-            "n": 93,
-            "exp_plan": 0.055
+            "n": 89,
+            "exp_plan": 0.035
           }
         },
         "regime": {
           "positive": {
-            "n": 49,
-            "exp_plan": 0.163
+            "n": 37,
+            "exp_plan": -0.036
           },
           "negative": {
             "n": 83,
@@ -808,37 +808,37 @@
           }
         },
         "wall_in_path": {
-          "clear": {
-            "n": 52,
-            "exp_plan": 0.283
-          },
           "blocked": {
-            "n": 80,
-            "exp_plan": -0.028
+            "n": 73,
+            "exp_plan": -0.07
+          },
+          "clear": {
+            "n": 47,
+            "exp_plan": 0.174
           }
         }
       },
       "mid": {
         "all": {
           "all": {
-            "n": 132,
-            "exp_plan": 0.167
+            "n": 120,
+            "exp_plan": 0.155
           }
         },
         "open_vs_flip": {
           "above": {
-            "n": 39,
-            "exp_plan": 0.084
+            "n": 31,
+            "exp_plan": -0.101
           },
           "below": {
-            "n": 93,
-            "exp_plan": 0.202
+            "n": 89,
+            "exp_plan": 0.244
           }
         },
         "regime": {
           "positive": {
-            "n": 49,
-            "exp_plan": 0.037
+            "n": 37,
+            "exp_plan": -0.044
           },
           "negative": {
             "n": 83,
@@ -846,13 +846,13 @@
           }
         },
         "wall_in_path": {
-          "clear": {
-            "n": 52,
-            "exp_plan": 0.478
-          },
           "blocked": {
-            "n": 80,
-            "exp_plan": -0.035
+            "n": 73,
+            "exp_plan": 0.009
+          },
+          "clear": {
+            "n": 47,
+            "exp_plan": 0.382
           }
         }
       }
