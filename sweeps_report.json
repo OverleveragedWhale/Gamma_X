@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28 21:52 UTC",
+  "generated": "2026-12-05 22:00 UTC",
   "rules": {
     "target": {
       "ES": 10.0,
@@ -39,31 +39,31 @@
       "end": "16:00",
       "spent_from": "09:30",
       "time_exit": "12:00",
-      "sessions": 88,
+      "sessions": 78,
       "symbols": {
         "ES": {
-          "trades": 15,
-          "days_with_trade": 11,
+          "trades": 14,
+          "days_with_trade": 10,
           "gates": {
             "all": {
               "held": {
-                "n": 15,
+                "n": 14,
                 "won": 1,
-                "lost": 11,
+                "lost": 10,
                 "win_rate": 0.07,
-                "exp_r": -0.51,
-                "sum_r": -7.67,
-                "sum_usd": -1038,
+                "exp_r": -0.48,
+                "sum_r": -6.67,
+                "sum_usd": -876,
                 "max_dd_usd": -1075
               },
               "time_exit": {
-                "n": 15,
+                "n": 14,
                 "won": 1,
-                "lost": 11,
+                "lost": 10,
                 "win_rate": 0.07,
-                "exp_r": -0.51,
-                "sum_r": -7.67,
-                "sum_usd": -1038,
+                "exp_r": -0.48,
+                "sum_r": -6.67,
+                "sum_usd": -876,
                 "max_dd_usd": -1075
               }
             },
@@ -91,24 +91,24 @@
             },
             "positive gamma": {
               "held": {
-                "n": 7,
+                "n": 6,
                 "won": 1,
-                "lost": 4,
-                "win_rate": 0.14,
-                "exp_r": -0.1,
-                "sum_r": -0.67,
-                "sum_usd": -113,
-                "max_dd_usd": -312
+                "lost": 3,
+                "win_rate": 0.17,
+                "exp_r": 0.06,
+                "sum_r": 0.33,
+                "sum_usd": 50,
+                "max_dd_usd": -288
               },
               "time_exit": {
-                "n": 7,
+                "n": 6,
                 "won": 1,
-                "lost": 4,
-                "win_rate": 0.14,
-                "exp_r": -0.1,
-                "sum_r": -0.67,
-                "sum_usd": -113,
-                "max_dd_usd": -312
+                "lost": 3,
+                "win_rate": 0.17,
+                "exp_r": 0.06,
+                "sum_r": 0.33,
+                "sum_usd": 50,
+                "max_dd_usd": -288
               }
             },
             "at a gamma level": {
@@ -135,23 +135,23 @@
             },
             "not at a gamma level": {
               "held": {
-                "n": 13,
+                "n": 12,
                 "won": 1,
-                "lost": 10,
+                "lost": 9,
                 "win_rate": 0.08,
-                "exp_r": -0.51,
-                "sum_r": -6.67,
-                "sum_usd": -938,
+                "exp_r": -0.47,
+                "sum_r": -5.67,
+                "sum_usd": -776,
                 "max_dd_usd": -975
               },
               "time_exit": {
-                "n": 13,
+                "n": 12,
                 "won": 1,
-                "lost": 10,
+                "lost": 9,
                 "win_rate": 0.08,
-                "exp_r": -0.51,
-                "sum_r": -6.67,
-                "sum_usd": -938,
+                "exp_r": -0.47,
+                "sum_r": -5.67,
+                "sum_usd": -776,
                 "max_dd_usd": -975
               }
             },
@@ -207,8 +207,8 @@
                 "win_rate": 0.2,
                 "exp_r": 0.27,
                 "sum_r": 1.33,
-                "sum_usd": 162,
-                "max_dd_usd": -338
+                "sum_usd": 150,
+                "max_dd_usd": -350
               },
               "time_exit": {
                 "n": 5,
@@ -217,58 +217,58 @@
                 "win_rate": 0.2,
                 "exp_r": 0.27,
                 "sum_r": 1.33,
-                "sum_usd": 162,
-                "max_dd_usd": -338
+                "sum_usd": 150,
+                "max_dd_usd": -350
               }
             },
             "overnight (ON/A/L)": {
               "held": {
-                "n": 10,
+                "n": 9,
                 "won": 0,
-                "lost": 9,
+                "lost": 8,
                 "win_rate": 0.0,
-                "exp_r": -0.9,
-                "sum_r": -9.0,
-                "sum_usd": -1200,
-                "max_dd_usd": -1200
+                "exp_r": -0.89,
+                "sum_r": -8.0,
+                "sum_usd": -1025,
+                "max_dd_usd": -1025
               },
               "time_exit": {
-                "n": 10,
+                "n": 9,
                 "won": 0,
-                "lost": 9,
+                "lost": 8,
                 "win_rate": 0.0,
-                "exp_r": -0.9,
-                "sum_r": -9.0,
-                "sum_usd": -1200,
-                "max_dd_usd": -1200
+                "exp_r": -0.89,
+                "sum_r": -8.0,
+                "sum_usd": -1025,
+                "max_dd_usd": -1025
               }
             }
           }
         },
         "NQ": {
-          "trades": 5,
-          "days_with_trade": 5,
+          "trades": 3,
+          "days_with_trade": 3,
           "gates": {
             "all": {
               "held": {
-                "n": 5,
-                "won": 2,
+                "n": 3,
+                "won": 1,
                 "lost": 2,
-                "win_rate": 0.4,
-                "exp_r": 0.19,
-                "sum_r": 0.93,
-                "sum_usd": 1142,
-                "max_dd_usd": -455
+                "win_rate": 0.33,
+                "exp_r": -0.18,
+                "sum_r": -0.55,
+                "sum_usd": 368,
+                "max_dd_usd": -430
               },
               "time_exit": {
-                "n": 5,
-                "won": 2,
+                "n": 3,
+                "won": 1,
                 "lost": 2,
-                "win_rate": 0.4,
-                "exp_r": 0.19,
-                "sum_r": 0.93,
-                "sum_usd": 1142,
-                "max_dd_usd": -455
+                "win_rate": 0.33,
+                "exp_r": -0.18,
+                "sum_r": -0.55,
+                "sum_usd": 368,
+                "max_dd_usd": -430
               }
             },
             "negative gamma": {
@@ -277,86 +277,58 @@
                 "won": 1,
                 "lost": 2,
                 "win_rate": 0.33,
-                "exp_r": -0.17,
-                "sum_r": -0.52,
-                "sum_usd": 344,
-                "max_dd_usd": -455
+                "exp_r": -0.18,
+                "sum_r": -0.55,
+                "sum_usd": 368,
+                "max_dd_usd": -430
               },
               "time_exit": {
                 "n": 3,
                 "won": 1,
                 "lost": 2,
                 "win_rate": 0.33,
-                "exp_r": -0.17,
-                "sum_r": -0.52,
-                "sum_usd": 344,
-                "max_dd_usd": -455
+                "exp_r": -0.18,
+                "sum_r": -0.55,
+                "sum_usd": 368,
+                "max_dd_usd": -430
               }
             },
             "positive gamma": {
               "held": {
-                "n": 2,
-                "won": 1,
-                "lost": 0,
-                "win_rate": 0.5,
-                "exp_r": 0.72,
-                "sum_r": 1.45,
-                "sum_usd": 798,
-                "max_dd_usd": 0
+                "n": 0
               },
               "time_exit": {
-                "n": 2,
-                "won": 1,
-                "lost": 0,
-                "win_rate": 0.5,
-                "exp_r": 0.72,
-                "sum_r": 1.45,
-                "sum_usd": 798,
-                "max_dd_usd": 0
+                "n": 0
               }
             },
             "at a gamma level": {
               "held": {
-                "n": 1,
-                "won": 1,
-                "lost": 0,
-                "win_rate": 1.0,
-                "exp_r": 1.45,
-                "sum_r": 1.45,
-                "sum_usd": 798,
-                "max_dd_usd": 0
+                "n": 0
               },
               "time_exit": {
-                "n": 1,
-                "won": 1,
-                "lost": 0,
-                "win_rate": 1.0,
-                "exp_r": 1.45,
-                "sum_r": 1.45,
-                "sum_usd": 798,
-                "max_dd_usd": 0
+                "n": 0
               }
             },
             "not at a gamma level": {
               "held": {
-                "n": 4,
+                "n": 3,
                 "won": 1,
                 "lost": 2,
-                "win_rate": 0.25,
-                "exp_r": -0.13,
-                "sum_r": -0.52,
-                "sum_usd": 344,
-                "max_dd_usd": -455
+                "win_rate": 0.33,
+                "exp_r": -0.18,
+                "sum_r": -0.55,
+                "sum_usd": 368,
+                "max_dd_usd": -430
               },
               "time_exit": {
-                "n": 4,
+                "n": 3,
                 "won": 1,
                 "lost": 2,
-                "win_rate": 0.25,
-                "exp_r": -0.13,
-                "sum_r": -0.52,
-                "sum_usd": 344,
-                "max_dd_usd": -455
+                "win_rate": 0.33,
+                "exp_r": -0.18,
+                "sum_r": -0.55,
+                "sum_usd": 368,
+                "max_dd_usd": -430
               }
             },
             "gamma level + negative": {
@@ -369,24 +341,10 @@
             },
             "gamma level + positive": {
               "held": {
-                "n": 1,
-                "won": 1,
-                "lost": 0,
-                "win_rate": 1.0,
-                "exp_r": 1.45,
-                "sum_r": 1.45,
-                "sum_usd": 798,
-                "max_dd_usd": 0
+                "n": 0
               },
               "time_exit": {
-                "n": 1,
-                "won": 1,
-                "lost": 0,
-                "win_rate": 1.0,
-                "exp_r": 1.45,
-                "sum_r": 1.45,
-                "sum_usd": 798,
-                "max_dd_usd": 0
+                "n": 0
               }
             },
             "prior day (PDH/PDL)": {
@@ -399,24 +357,24 @@
             },
             "overnight (ON/A/L)": {
               "held": {
-                "n": 5,
-                "won": 2,
+                "n": 3,
+                "won": 1,
                 "lost": 2,
-                "win_rate": 0.4,
-                "exp_r": 0.19,
-                "sum_r": 0.93,
-                "sum_usd": 1142,
-                "max_dd_usd": -455
+                "win_rate": 0.33,
+                "exp_r": -0.18,
+                "sum_r": -0.55,
+                "sum_usd": 368,
+                "max_dd_usd": -430
               },
               "time_exit": {
-                "n": 5,
-                "won": 2,
+                "n": 3,
+                "won": 1,
                 "lost": 2,
-                "win_rate": 0.4,
-                "exp_r": 0.19,
-                "sum_r": 0.93,
-                "sum_usd": 1142,
-                "max_dd_usd": -455
+                "win_rate": 0.33,
+                "exp_r": -0.18,
+                "sum_r": -0.55,
+                "sum_usd": 368,
+                "max_dd_usd": -430
               }
             }
           }
@@ -435,31 +393,31 @@
       "end": "09:30",
       "spent_from": null,
       "time_exit": "08:00",
-      "sessions": 84,
+      "sessions": 76,
       "symbols": {
         "ES": {
-          "trades": 18,
-          "days_with_trade": 18,
+          "trades": 16,
+          "days_with_trade": 16,
           "gates": {
             "all": {
               "held": {
-                "n": 18,
-                "won": 4,
-                "lost": 9,
-                "win_rate": 0.22,
-                "exp_r": 0.11,
-                "sum_r": 1.97,
-                "sum_usd": 714,
+                "n": 16,
+                "won": 3,
+                "lost": 8,
+                "win_rate": 0.19,
+                "exp_r": 0.04,
+                "sum_r": 0.61,
+                "sum_usd": 314,
                 "max_dd_usd": -475
               },
               "time_exit": {
-                "n": 18,
-                "won": 4,
-                "lost": 9,
-                "win_rate": 0.22,
-                "exp_r": 0.12,
-                "sum_r": 2.22,
-                "sum_usd": 752,
+                "n": 16,
+                "won": 3,
+                "lost": 8,
+                "win_rate": 0.19,
+                "exp_r": 0.05,
+                "sum_r": 0.86,
+                "sum_usd": 352,
                 "max_dd_usd": -475
               }
             },
@@ -469,9 +427,9 @@
                 "won": 3,
                 "lost": 5,
                 "win_rate": 0.3,
-                "exp_r": 0.39,
-                "sum_r": 3.86,
-                "sum_usd": 626,
+                "exp_r": 0.36,
+                "sum_r": 3.61,
+                "sum_usd": 627,
                 "max_dd_usd": -362
               },
               "time_exit": {
@@ -479,32 +437,32 @@
                 "won": 3,
                 "lost": 5,
                 "win_rate": 0.3,
-                "exp_r": 0.41,
-                "sum_r": 4.11,
-                "sum_usd": 663,
+                "exp_r": 0.39,
+                "sum_r": 3.86,
+                "sum_usd": 664,
                 "max_dd_usd": -362
               }
             },
             "positive gamma": {
               "held": {
-                "n": 8,
-                "won": 1,
-                "lost": 4,
-                "win_rate": 0.12,
-                "exp_r": -0.24,
-                "sum_r": -1.89,
-                "sum_usd": 89,
-                "max_dd_usd": -412
+                "n": 6,
+                "won": 0,
+                "lost": 3,
+                "win_rate": 0.0,
+                "exp_r": -0.5,
+                "sum_r": -3.0,
+                "sum_usd": -312,
+                "max_dd_usd": -312
               },
               "time_exit": {
-                "n": 8,
-                "won": 1,
-                "lost": 4,
-                "win_rate": 0.12,
-                "exp_r": -0.24,
-                "sum_r": -1.89,
-                "sum_usd": 89,
-                "max_dd_usd": -412
+                "n": 6,
+                "won": 0,
+                "lost": 3,
+                "win_rate": 0.0,
+                "exp_r": -0.5,
+                "sum_r": -3.0,
+                "sum_usd": -312,
+                "max_dd_usd": -312
               }
             },
             "at a gamma level": {
@@ -513,9 +471,9 @@
                 "won": 2,
                 "lost": 3,
                 "win_rate": 0.4,
-                "exp_r": 0.6,
-                "sum_r": 3.0,
-                "sum_usd": 588,
+                "exp_r": 0.55,
+                "sum_r": 2.75,
+                "sum_usd": 589,
                 "max_dd_usd": -262
               },
               "time_exit": {
@@ -523,31 +481,31 @@
                 "won": 2,
                 "lost": 3,
                 "win_rate": 0.4,
-                "exp_r": 0.6,
-                "sum_r": 3.0,
-                "sum_usd": 588,
+                "exp_r": 0.55,
+                "sum_r": 2.75,
+                "sum_usd": 589,
                 "max_dd_usd": -262
               }
             },
             "not at a gamma level": {
               "held": {
-                "n": 13,
-                "won": 2,
-                "lost": 6,
-                "win_rate": 0.15,
-                "exp_r": -0.08,
-                "sum_r": -1.03,
-                "sum_usd": 127,
+                "n": 11,
+                "won": 1,
+                "lost": 5,
+                "win_rate": 0.09,
+                "exp_r": -0.19,
+                "sum_r": -2.14,
+                "sum_usd": -274,
                 "max_dd_usd": -662
               },
               "time_exit": {
-                "n": 13,
-                "won": 2,
-                "lost": 6,
-                "win_rate": 0.15,
-                "exp_r": -0.06,
-                "sum_r": -0.78,
-                "sum_usd": 164,
+                "n": 11,
+                "won": 1,
+                "lost": 5,
+                "win_rate": 0.09,
+                "exp_r": -0.17,
+                "sum_r": -1.89,
+                "sum_usd": -237,
                 "max_dd_usd": -625
               }
             },
@@ -557,9 +515,9 @@
                 "won": 2,
                 "lost": 2,
                 "win_rate": 0.5,
-                "exp_r": 1.0,
-                "sum_r": 4.0,
-                "sum_usd": 688,
+                "exp_r": 0.94,
+                "sum_r": 3.75,
+                "sum_usd": 689,
                 "max_dd_usd": -162
               },
               "time_exit": {
@@ -567,9 +525,9 @@
                 "won": 2,
                 "lost": 2,
                 "win_rate": 0.5,
-                "exp_r": 1.0,
-                "sum_r": 4.0,
-                "sum_usd": 688,
+                "exp_r": 0.94,
+                "sum_r": 3.75,
+                "sum_usd": 689,
                 "max_dd_usd": -162
               }
             },
@@ -605,139 +563,139 @@
             },
             "overnight (ON/A/L)": {
               "held": {
-                "n": 18,
-                "won": 4,
-                "lost": 9,
-                "win_rate": 0.22,
-                "exp_r": 0.11,
-                "sum_r": 1.97,
-                "sum_usd": 714,
+                "n": 16,
+                "won": 3,
+                "lost": 8,
+                "win_rate": 0.19,
+                "exp_r": 0.04,
+                "sum_r": 0.61,
+                "sum_usd": 314,
                 "max_dd_usd": -475
               },
               "time_exit": {
-                "n": 18,
-                "won": 4,
-                "lost": 9,
-                "win_rate": 0.22,
-                "exp_r": 0.12,
-                "sum_r": 2.22,
-                "sum_usd": 752,
+                "n": 16,
+                "won": 3,
+                "lost": 8,
+                "win_rate": 0.19,
+                "exp_r": 0.05,
+                "sum_r": 0.86,
+                "sum_usd": 352,
                 "max_dd_usd": -475
               }
             }
           }
         },
         "NQ": {
-          "trades": 15,
-          "days_with_trade": 15,
+          "trades": 13,
+          "days_with_trade": 13,
           "gates": {
             "all": {
               "held": {
-                "n": 15,
-                "won": 4,
-                "lost": 10,
-                "win_rate": 0.27,
-                "exp_r": -0.02,
-                "sum_r": -0.23,
-                "sum_usd": 223,
-                "max_dd_usd": -1555
+                "n": 13,
+                "won": 3,
+                "lost": 8,
+                "win_rate": 0.23,
+                "exp_r": 0.0,
+                "sum_r": 0.02,
+                "sum_usd": -141,
+                "max_dd_usd": -1270
               },
               "time_exit": {
-                "n": 15,
-                "won": 4,
-                "lost": 10,
-                "win_rate": 0.27,
-                "exp_r": -0.02,
-                "sum_r": -0.23,
-                "sum_usd": 223,
-                "max_dd_usd": -1555
+                "n": 13,
+                "won": 3,
+                "lost": 8,
+                "win_rate": 0.23,
+                "exp_r": 0.0,
+                "sum_r": 0.02,
+                "sum_usd": -141,
+                "max_dd_usd": -1270
               }
             },
             "negative gamma": {
               "held": {
                 "n": 8,
                 "won": 2,
-                "lost": 5,
+                "lost": 4,
                 "win_rate": 0.25,
-                "exp_r": -0.04,
-                "sum_r": -0.29,
-                "sum_usd": -246,
-                "max_dd_usd": -1555
+                "exp_r": 0.07,
+                "sum_r": 0.54,
+                "sum_usd": 29,
+                "max_dd_usd": -1270
               },
               "time_exit": {
                 "n": 8,
                 "won": 2,
-                "lost": 5,
+                "lost": 4,
                 "win_rate": 0.25,
-                "exp_r": -0.04,
-                "sum_r": -0.29,
-                "sum_usd": -246,
-                "max_dd_usd": -1555
+                "exp_r": 0.07,
+                "sum_r": 0.54,
+                "sum_usd": 29,
+                "max_dd_usd": -1270
               }
             },
             "positive gamma": {
               "held": {
-                "n": 7,
-                "won": 2,
-                "lost": 5,
-                "win_rate": 0.29,
-                "exp_r": 0.01,
-                "sum_r": 0.06,
-                "sum_usd": 468,
-                "max_dd_usd": -1130
+                "n": 5,
+                "won": 1,
+                "lost": 4,
+                "win_rate": 0.2,
+                "exp_r": -0.1,
+                "sum_r": -0.52,
+                "sum_usd": -170,
+                "max_dd_usd": -970
               },
               "time_exit": {
-                "n": 7,
-                "won": 2,
-                "lost": 5,
-                "win_rate": 0.29,
-                "exp_r": 0.01,
-                "sum_r": 0.06,
-                "sum_usd": 468,
-                "max_dd_usd": -1130
+                "n": 5,
+                "won": 1,
+                "lost": 4,
+                "win_rate": 0.2,
+                "exp_r": -0.1,
+                "sum_r": -0.52,
+                "sum_usd": -170,
+                "max_dd_usd": -970
               }
             },
             "at a gamma level": {
               "held": {
-                "n": 4,
+                "n": 3,
                 "won": 0,
-                "lost": 4,
+                "lost": 2,
                 "win_rate": 0.0,
-                "exp_r": -1.0,
-                "sum_r": -4.0,
-                "sum_usd": -1310,
-                "max_dd_usd": -1310
+                "exp_r": -0.67,
+                "sum_r": -2.0,
+                "sum_usd": -875,
+                "max_dd_usd": -875
               },
               "time_exit": {
-                "n": 4,
+                "n": 3,
                 "won": 0,
-                "lost": 4,
+                "lost": 2,
                 "win_rate": 0.0,
-                "exp_r": -1.0,
-                "sum_r": -4.0,
-                "sum_usd": -1310,
-                "max_dd_usd": -1310
+                "exp_r": -0.67,
+                "sum_r": -2.0,
+                "sum_usd": -875,
+                "max_dd_usd": -875
               }
             },
             "not at a gamma level": {
               "held": {
-                "n": 11,
-                "won": 4,
+                "n": 10,
+                "won": 3,
                 "lost": 6,
-                "win_rate": 0.36,
-                "exp_r": 0.34,
-                "sum_r": 3.77,
-                "sum_usd": 1533,
+                "win_rate": 0.3,
+                "exp_r": 0.2,
+                "sum_r": 2.02,
+                "sum_usd": 734,
                 "max_dd_usd": -695
               },
               "time_exit": {
-                "n": 11,
-                "won": 4,
+                "n": 10,
+                "won": 3,
                 "lost": 6,
-                "win_rate": 0.36,
-                "exp_r": 0.34,
-                "sum_r": 3.77,
-                "sum_usd": 1533,
+                "win_rate": 0.3,
+                "exp_r": 0.2,
+                "sum_r": 2.02,
+                "sum_usd": 734,
                 "max_dd_usd": -695
               }
             },
@@ -745,44 +703,30 @@
               "held": {
                 "n": 3,
                 "won": 0,
-                "lost": 3,
+                "lost": 2,
                 "win_rate": 0.0,
-                "exp_r": -1.0,
-                "sum_r": -3.0,
-                "sum_usd": -1150,
-                "max_dd_usd": -1150
+                "exp_r": -0.67,
+                "sum_r": -2.0,
+                "sum_usd": -875,
+                "max_dd_usd": -875
               },
               "time_exit": {
                 "n": 3,
                 "won": 0,
-                "lost": 3,
+                "lost": 2,
                 "win_rate": 0.0,
-                "exp_r": -1.0,
-                "sum_r": -3.0,
-                "sum_usd": -1150,
-                "max_dd_usd": -1150
+                "exp_r": -0.67,
+                "sum_r": -2.0,
+                "sum_usd": -875,
+                "max_dd_usd": -875
               }
             },
             "gamma level + positive": {
               "held": {
-                "n": 1,
-                "won": 0,
-                "lost": 1,
-                "win_rate": 0.0,
-                "exp_r": -1.0,
-                "sum_r": -1.0,
-                "sum_usd": -160,
-                "max_dd_usd": -160
+                "n": 0
               },
               "time_exit": {
-                "n": 1,
-                "won": 0,
-                "lost": 1,
-                "win_rate": 0.0,
-                "exp_r": -1.0,
-                "sum_r": -1.0,
-                "sum_usd": -160,
-                "max_dd_usd": -160
+                "n": 0
               }
             },
             "prior day (PDH/PDL)": {
@@ -795,24 +739,24 @@
             },
             "overnight (ON/A/L)": {
               "held": {
-                "n": 15,
-                "won": 4,
-                "lost": 10,
-                "win_rate": 0.27,
-                "exp_r": -0.02,
-                "sum_r": -0.23,
-                "sum_usd": 223,
-                "max_dd_usd": -1555
+                "n": 13,
+                "won": 3,
+                "lost": 8,
+                "win_rate": 0.23,
+                "exp_r": 0.0,
+                "sum_r": 0.02,
+                "sum_usd": -141,
+                "max_dd_usd": -1270
               },
               "time_exit": {
-                "n": 15,
-                "won": 4,
-                "lost": 10,
-                "win_rate": 0.27,
-                "exp_r": -0.02,
-                "sum_r": -0.23,
-                "sum_usd": 223,
-                "max_dd_usd": -1555
+                "n": 13,
+                "won": 3,
+                "lost": 8,
+                "win_rate": 0.23,
+                "exp_r": 0.0,
+                "sum_r": 0.02,
+                "sum_usd": -141,
+                "max_dd_usd": -1270
               }
             }
           }
@@ -831,7 +775,7 @@
       "end": "16:00",
       "spent_from": null,
       "time_exit": "12:00",
-      "sessions": 88,
+      "sessions": 78,
       "symbols": {
         "ES": {
           "trades": 8,
@@ -845,8 +789,8 @@
                 "win_rate": 0.0,
                 "exp_r": -0.88,
                 "sum_r": -7.0,
-                "sum_usd": -925,
-                "max_dd_usd": -925
+                "sum_usd": -912,
+                "max_dd_usd": -912
               },
               "time_exit": {
                 "n": 8,
@@ -855,8 +799,8 @@
                 "win_rate": 0.0,
                 "exp_r": -0.88,
                 "sum_r": -7.0,
-                "sum_usd": -925,
-                "max_dd_usd": -925
+                "sum_usd": -912,
+                "max_dd_usd": -912
               }
             },
             "negative gamma": {
@@ -867,8 +811,8 @@
                 "win_rate": 0.0,
                 "exp_r": -0.86,
                 "sum_r": -6.0,
-                "sum_usd": -738,
-                "max_dd_usd": -738
+                "sum_usd": -725,
+                "max_dd_usd": -725
               },
               "time_exit": {
                 "n": 7,
@@ -877,8 +821,8 @@
                 "win_rate": 0.0,
                 "exp_r": -0.86,
                 "sum_r": -6.0,
-                "sum_usd": -738,
-                "max_dd_usd": -738
+                "sum_usd": -725,
+                "max_dd_usd": -725
               }
             },
             "positive gamma": {
@@ -911,8 +855,8 @@
                 "win_rate": 0.0,
                 "exp_r": -1.0,
                 "sum_r": -3.0,
-                "sum_usd": -400,
-                "max_dd_usd": -400
+                "sum_usd": -388,
+                "max_dd_usd": -388
               },
               "time_exit": {
                 "n": 3,
@@ -921,8 +865,8 @@
                 "win_rate": 0.0,
                 "exp_r": -1.0,
                 "sum_r": -3.0,
-                "sum_usd": -400,
-                "max_dd_usd": -400
+                "sum_usd": -388,
+                "max_dd_usd": -388
               }
             },
             "not at a gamma level": {
@@ -955,8 +899,8 @@
                 "win_rate": 0.0,
                 "exp_r": -1.0,
                 "sum_r": -2.0,
-                "sum_usd": -212,
-                "max_dd_usd": -212
+                "sum_usd": -200,
+                "max_dd_usd": -200
               },
               "time_exit": {
                 "n": 2,
@@ -965,8 +909,8 @@
                 "win_rate": 0.0,
                 "exp_r": -1.0,
                 "sum_r": -2.0,
-                "sum_usd": -212,
-                "max_dd_usd": -212
+                "sum_usd": -200,
+                "max_dd_usd": -200
               }
             },
             "gamma level + positive": {
@@ -1007,8 +951,8 @@
                 "win_rate": 0.0,
                 "exp_r": -0.88,
                 "sum_r": -7.0,
-                "sum_usd": -925,
-                "max_dd_usd": -925
+                "sum_usd": -912,
+                "max_dd_usd": -912
               },
               "time_exit": {
                 "n": 8,
@@ -1017,35 +961,35 @@
                 "win_rate": 0.0,
                 "exp_r": -0.88,
                 "sum_r": -7.0,
-                "sum_usd": -925,
-                "max_dd_usd": -925
+                "sum_usd": -912,
+                "max_dd_usd": -912
               }
             }
           }
         },
         "NQ": {
-          "trades": 8,
-          "days_with_trade": 8,
+          "trades": 6,
+          "days_with_trade": 6,
           "gates": {
             "all": {
               "held": {
-                "n": 8,
+                "n": 6,
                 "won": 2,
-                "lost": 5,
-                "win_rate": 0.25,
-                "exp_r": -0.21,
-                "sum_r": -1.72,
-                "sum_usd": 285,
+                "lost": 4,
+                "win_rate": 0.33,
+                "exp_r": -0.12,
+                "sum_r": -0.75,
+                "sum_usd": 558,
                 "max_dd_usd": -770
               },
               "time_exit": {
-                "n": 8,
+                "n": 6,
                 "won": 2,
-                "lost": 5,
-                "win_rate": 0.25,
-                "exp_r": -0.21,
-                "sum_r": -1.72,
-                "sum_usd": 285,
+                "lost": 4,
+                "win_rate": 0.33,
+                "exp_r": -0.12,
+                "sum_r": -0.75,
+                "sum_usd": 558,
                 "max_dd_usd": -770
               }
             },
@@ -1055,9 +999,9 @@
                 "won": 2,
                 "lost": 3,
                 "win_rate": 0.4,
-                "exp_r": 0.06,
-                "sum_r": 0.28,
-                "sum_usd": 985,
+                "exp_r": 0.05,
+                "sum_r": 0.25,
+                "sum_usd": 1008,
                 "max_dd_usd": -320
               },
               "time_exit": {
@@ -1065,32 +1009,32 @@
                 "won": 2,
                 "lost": 3,
                 "win_rate": 0.4,
-                "exp_r": 0.06,
-                "sum_r": 0.28,
-                "sum_usd": 985,
+                "exp_r": 0.05,
+                "sum_r": 0.25,
+                "sum_usd": 1008,
                 "max_dd_usd": -320
               }
             },
             "positive gamma": {
               "held": {
-                "n": 3,
+                "n": 1,
                 "won": 0,
-                "lost": 2,
+                "lost": 1,
                 "win_rate": 0.0,
-                "exp_r": -0.67,
-                "sum_r": -2.0,
-                "sum_usd": -700,
-                "max_dd_usd": -700
+                "exp_r": -1.0,
+                "sum_r": -1.0,
+                "sum_usd": -450,
+                "max_dd_usd": -450
               },
               "time_exit": {
-                "n": 3,
+                "n": 1,
                 "won": 0,
-                "lost": 2,
+                "lost": 1,
                 "win_rate": 0.0,
-                "exp_r": -0.67,
-                "sum_r": -2.0,
-                "sum_usd": -700,
-                "max_dd_usd": -700
+                "exp_r": -1.0,
+                "sum_r": -1.0,
+                "sum_usd": -450,
+                "max_dd_usd": -450
               }
             },
             "at a gamma level": {
@@ -1117,23 +1061,23 @@
             },
             "not at a gamma level": {
               "held": {
-                "n": 7,
+                "n": 5,
                 "won": 2,
-                "lost": 4,
-                "win_rate": 0.29,
-                "exp_r": -0.1,
-                "sum_r": -0.72,
-                "sum_usd": 735,
+                "lost": 3,
+                "win_rate": 0.4,
+                "exp_r": 0.05,
+                "sum_r": 0.25,
+                "sum_usd": 1008,
                 "max_dd_usd": -320
               },
               "time_exit": {
-                "n": 7,
+                "n": 5,
                 "won": 2,
-                "lost": 4,
-                "win_rate": 0.29,
-                "exp_r": -0.1,
-                "sum_r": -0.72,
-                "sum_usd": 735,
+                "lost": 3,
+                "win_rate": 0.4,
+                "exp_r": 0.05,
+                "sum_r": 0.25,
+                "sum_usd": 1008,
                 "max_dd_usd": -320
               }
             },
@@ -1177,23 +1121,23 @@
             },
             "overnight (ON/A/L)": {
               "held": {
-                "n": 8,
+                "n": 6,
                 "won": 2,
-                "lost": 5,
-                "win_rate": 0.25,
-                "exp_r": -0.21,
-                "sum_r": -1.72,
-                "sum_usd": 285,
+                "lost": 4,
+                "win_rate": 0.33,
+                "exp_r": -0.12,
+                "sum_r": -0.75,
+                "sum_usd": 558,
                 "max_dd_usd": -770
               },
               "time_exit": {
-                "n": 8,
+                "n": 6,
                 "won": 2,
-                "lost": 5,
-                "win_rate": 0.25,
-                "exp_r": -0.21,
-                "sum_r": -1.72,
-                "sum_usd": 285,
+                "lost": 4,
+                "win_rate": 0.33,
+                "exp_r": -0.12,
+                "sum_r": -0.75,
+                "sum_usd": 558,
                 "max_dd_usd": -770
               }
             }
