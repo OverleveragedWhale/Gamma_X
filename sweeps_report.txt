@@ -1,17 +1,16 @@
 
-=== day: Any prior level, 09:50-11:30  (map at or before 09:50, 66 symbol-sessions)
+=== day: Any prior level, 09:50-11:30  (map at or before 09:50, 58 symbol-sessions)
 
-ES  11 trades on 8 days  (target 10, stop 2-5)
+ES  9 trades on 6 days  (target 10, stop 2-5)
   gate                         n  won  win%  exp R  $ total  max DD  | exit 12:00: exp R, $
-  all                         11    0    0%  -0.73   -1,075  -1,075  | -0.73   -1,075
+  all                          9    0    0%  -0.78     -975    -975  | -0.78     -975
   negative gamma               7    0    0%  -0.86     -788    -788  | -0.86     -788
-  positive gamma               4    0    0%  -0.50     -288    -288  | -0.50     -288
-  at a gamma level             2    0    0%  -0.50     -100    -100  | -0.50     -100
-  not at a gamma level         9    0    0%  -0.78     -975    -975  | -0.78     -975
+  positive gamma               2    0    0%  -0.50     -188    -188  | -0.50     -188
+  at a gamma level             1    0    0%  -1.00     -100    -100  | -1.00     -100
+  not at a gamma level         8    0    0%  -0.75     -875    -875  | -0.75     -875
   gamma level + negative       1    0    0%  -1.00     -100    -100  | -1.00     -100
-  gamma level + positive       1    0    0%   0.00        0       0  |  0.00        0
-  prior day (PDH/PDL)          4    0    0%  -0.50     -350    -350  | -0.50     -350
-  overnight (ON/A/L)           7    0    0%  -0.86     -725    -725  | -0.86     -725
+  prior day (PDH/PDL)          3    0    0%  -0.67     -350    -350  | -0.67     -350
+  overnight (ON/A/L)           6    0    0%  -0.83     -625    -625  | -0.83     -625
 
 NQ  3 trades on 3 days  (target 40, stop 8-30)
   gate                         n  won  win%  exp R  $ total  max DD  | exit 12:00: exp R, $
@@ -20,41 +19,40 @@ NQ  3 trades on 3 days  (target 40, stop 8-30)
   not at a gamma level         3    1   33%  -0.18      368    -430  | -0.18      368
   overnight (ON/A/L)           3    1   33%  -0.18      368    -430  | -0.18      368
 
-=== london: Asia range swept in London, 03:00-08:00  (map at or before 03:00, 66 symbol-sessions)
+=== london: Asia range swept in London, 03:00-08:00  (map at or before 03:00, 58 symbol-sessions)
 
-ES  13 trades on 13 days  (target 10, stop 2-5)
+ES  10 trades on 10 days  (target 10, stop 2-5)
   gate                         n  won  win%  exp R  $ total  max DD  | exit 08:00: exp R, $
-  all                         13    2   15%  -0.02       39    -362  |  0.00       76
+  all                         10    2   20%   0.17      239    -362  |  0.20      276
   negative gamma               8    2   25%   0.22      239    -362  |  0.25      276
-  positive gamma               5    0    0%  -0.40     -200    -200  | -0.40     -200
-  at a gamma level             5    2   40%   0.55      589    -262  |  0.55      589
-  not at a gamma level         8    0    0%  -0.38     -550    -550  | -0.34     -512
+  positive gamma               2    0    0%   0.00        0       0  |  0.00        0
+  at a gamma level             4    2   50%   0.94      689    -162  |  0.94      689
+  not at a gamma level         6    0    0%  -0.33     -450    -450  | -0.29     -412
   gamma level + negative       4    2   50%   0.94      689    -162  |  0.94      689
-  gamma level + positive       1    0    0%  -1.00     -100    -100  | -1.00     -100
-  overnight (ON/A/L)          13    2   15%  -0.02       39    -362  |  0.00       76
+  overnight (ON/A/L)          10    2   20%   0.17      239    -362  |  0.20      276
 
-NQ  11 trades on 11 days  (target 40, stop 8-30)
+NQ  8 trades on 8 days  (target 40, stop 8-30)
   gate                         n  won  win%  exp R  $ total  max DD  | exit 08:00: exp R, $
-  all                         11    2   18%  -0.17     -641  -1,270  | -0.17     -641
+  all                          8    2   25%   0.14       29  -1,270  |  0.14       29
   negative gamma               7    1   14%  -0.34     -771  -1,270  | -0.34     -771
-  positive gamma               4    1   25%   0.12      130    -670  |  0.12      130
+  positive gamma               1    1  100%   3.48      800       0  |  3.48      800
   at a gamma level             3    0    0%  -0.67     -875    -875  | -0.67     -875
-  not at a gamma level         8    2   25%   0.01      234    -695  |  0.01      234
+  not at a gamma level         5    2   40%   0.62      904    -695  |  0.62      904
   gamma level + negative       3    0    0%  -0.67     -875    -875  | -0.67     -875
-  overnight (ON/A/L)          11    2   18%  -0.17     -641  -1,270  | -0.17     -641
+  overnight (ON/A/L)           8    2   25%   0.14       29  -1,270  |  0.14       29
 
-=== nyopen: London range swept at the NY open, 09:30-11:30  (map at or before 09:30, 66 symbol-sessions)
+=== nyopen: London range swept at the NY open, 09:30-11:30  (map at or before 09:30, 58 symbol-sessions)
 
-ES  7 trades on 6 days  (target 10, stop 2-5)
+ES  6 trades on 5 days  (target 10, stop 2-5)
   gate                         n  won  win%  exp R  $ total  max DD  | exit 12:00: exp R, $
-  all                          7    0    0%  -1.00     -912    -912  | -1.00     -912
-  negative gamma               6    0    0%  -1.00     -725    -725  | -1.00     -725
+  all                          6    0    0%  -1.00     -812    -812  | -1.00     -812
+  negative gamma               5    0    0%  -1.00     -625    -625  | -1.00     -625
   positive gamma               1    0    0%  -1.00     -188    -188  | -1.00     -188
-  at a gamma level             3    0    0%  -1.00     -388    -388  | -1.00     -388
+  at a gamma level             2    0    0%  -1.00     -288    -288  | -1.00     -288
   not at a gamma level         4    0    0%  -1.00     -525    -525  | -1.00     -525
-  gamma level + negative       2    0    0%  -1.00     -200    -200  | -1.00     -200
+  gamma level + negative       1    0    0%  -1.00     -100    -100  | -1.00     -100
   gamma level + positive       1    0    0%  -1.00     -188    -188  | -1.00     -188
-  overnight (ON/A/L)           7    0    0%  -1.00     -912    -912  | -1.00     -912
+  overnight (ON/A/L)           6    0    0%  -1.00     -812    -812  | -1.00     -812
 
 NQ  6 trades on 6 days  (target 40, stop 8-30)
   gate                         n  won  win%  exp R  $ total  max DD  | exit 12:00: exp R, $
